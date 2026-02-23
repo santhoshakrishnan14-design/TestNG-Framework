@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AddToCart">
+<listeners>
+
+<listener class-name="Amazon.PlaceOrder.TestComponents.Listeners"></listener>
+
+</listeners>
+  <test thread-count="5" name="TitanWatch;">
+    <classes>
+      <class name="Amazon.PlaceOrder.Watch"/>
+    </classes>
+  </test> <!-- TitanWatch -->
+</suite> <!-- AddToCart -->
